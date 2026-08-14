@@ -1,8 +1,8 @@
-import ServiceCard from "/src/components/ServiceCard";
-import WhatsAppButton from "/src/components/WhatsAppButton";
+import ServiceCard from "@/components/ServiceCard";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
-import { services } from "/src/data/services";
-import { siteConfig } from "/src/data/site";
+import { services } from "@/data/services";
+import { siteConfig } from "@/data/site";
 
 export const metadata = {
   title: "Layanan Taman",

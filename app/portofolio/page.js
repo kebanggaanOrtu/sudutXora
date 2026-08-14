@@ -1,8 +1,8 @@
-import PortfolioCard from "/src/components/PortfolioCard";
-import WhatsAppButton from "/src/components/WhatsAppButton";
+import PortfolioCard from "@/components/PortfolioCard";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
-import { portfolios } from "/src/data/portfolios";
-import { siteConfig } from "/src/data/site";
+import { portfolios } from "@/data/portfolios";
+import { siteConfig } from "@/data/site";
 
 export const metadata = {
   title: "Portofolio Taman",

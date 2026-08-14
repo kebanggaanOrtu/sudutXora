@@ -1,8 +1,8 @@
 import "./globals.css";
 
-import Header from "../src/components/Header";
-import Footer from "../src/components/Footer";
-import { siteConfig } from "../src/data/site";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import { siteConfig } from "@/data/site";
 
 export const metadata = {
   metadataBase: new URL("https://example.com"),

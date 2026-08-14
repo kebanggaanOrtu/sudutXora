@@ -2,10 +2,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import WhatsAppButton from "/src/components/WhatsAppButton";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
-import { services } from "/src/data/services";
-import { siteConfig } from "/src/data/site";
+import { services } from "@/data/services";
+import { siteConfig } from "@/data/site";
 
 export function generateStaticParams() {
   return services.map((service) => ({

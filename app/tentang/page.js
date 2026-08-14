@@ -1,8 +1,8 @@
 import Image from "next/image";
 
-import WhatsAppButton from "/src/components/WhatsAppButton";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
-import { siteConfig } from "/src/data/site";
+import { siteConfig } from "@/data/site";
 
 export const metadata = {
   title: "Tentang Kami",

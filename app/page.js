@@ -1,14 +1,14 @@
 import Image from "next/image";
 import Link from "next/link";
 
-import ServiceCard from "../src/components/ServiceCard";
-import PortfolioCard from "../src/components/PortfolioCard";
-import WhatsAppButton from "../src/components/WhatsAppButton";
+import ServiceCard from "@/components/ServiceCard";
+import PortfolioCard from "@/components/PortfolioCard";
+import WhatsAppButton from "@/components/WhatsAppButton";
 
-import { siteConfig } from "../src/data/site";
-import { services } from "../src/data/services";
-import { portfolios } from "../src/data/portfolios";
-import { testimonials } from "../src/data/testimonials";
+import { siteConfig } from "@/data/site";
+import { services } from "@/data/services";
+import { portfolios } from "@/data/portfolios";
+import { testimonials } from "@/data/testimonials";
 import {
   PiTreeEvergreen,
   PiBlueprint,
@@ -17,7 +17,7 @@ import {
   PiPlant,
   PiWrench,
 } from "react-icons/pi";
-import InteractiveMaps from "../src/components/InteractiveMaps";
+import InteractiveMaps from "@/components/InteractiveMaps";
 // import heroSession from "@/home/heroSession";
 // import projectWorkflow from "@/home/projectWorkflow";
 
