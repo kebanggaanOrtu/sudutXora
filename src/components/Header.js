@@ -28,6 +28,10 @@ const navigation = [
     label: "About Us",
     href: "/tentang",
   },
+    {
+    label: "FaQ",
+    href: "/faq",
+  },
 ];
 
 export default function Header() {

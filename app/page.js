@@ -179,187 +179,302 @@ export default function HomePage() {
         <div className="container-site relative z-10 -mt-7 mb-12">
 
           <div className="grid min-h-screen items-center gap-8 py-8 lg:grid-cols-2 lg:gap-10 lg:py-6">
+{/* LEFT */}
+<div className="order-2 relative flex min-h-[580px] flex-col justify-center lg:order-1">
 
-            {/* LEFT */}
-            <div className="order-2 lg:order-1">
+  {/* Large Decorative Number */}
+  <div className="pointer-events-none absolute -left-8 top-1/2 hidden -translate-y-1/2 select-none text-[220px] font-black leading-none tracking-[-0.12em] text-[#203321]/[0.028] xl:block">
+    01
+  </div>
 
-              <h1 className="mt5 text-4xl font-black leading-[1.05] text-[#203321] sm:text-5xl lg:text-6xl xl:text-7xl text-center sm:text-left">
+  {/* MAIN TYPOGRAPHY */}
+  <div className="relative">
 
-                Mewujudkan
-                <br />
-
-                <span className="text-[#486447] text-5xl lg:text-6xl xl:text-7xl">
-                  Ruang Hijau
-                </span>
-
-                <br />
-
-                Berkualitas
-
-              </h1>
-
-              <p className="mt-6 max-w-xl text-base leading-8 text-gray-600 lg:text-lg">
-
-                SudutXora menghadirkan solusi profesional dalam bidang
-                <strong className="text-[#203321]">
-                  {" "}
-                  Landscape,
-                  Architecture,
-                  Interior,
-                  Urban Planning,
-                  Construction,
-                  Supplier
-                </strong>
-                , serta layanan perawatan taman yang dirancang sesuai kebutuhan
-                dengan mengutamakan kualitas, estetika, dan keberlanjutan.
-
-              </p>
-
-              {/* Buttons */}
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-
-                <a
-                  href={whatsappLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="
-              rounded-2xl
-              bg-[#203321]
-              px-8
-              py-4
-              text-center
-              font-semibold
-              !text-white
-              transition-all
-              duration-300
-              hover:-translate-y-1
-              hover:bg-[#2c5f31]
-            "
-                > 
-                  Konsultasi Sekarang
-                </a>
-
-                <Link
-                  href="/portofolio"
-                  className="
-              rounded-2xl
-              border-2
-              border-[#203321]
-              px-8
-              py-4
-              text-center
-              font-semibold
-              text-[#203321]
-              transition-all
-              duration-300
-              hover:-translate-y-1
-              hover:bg-[#203321]
-              hover:!text-white
-            "
-                >
-                  Lihat Portofolio
-                </Link>
-
-              </div>
-
-            </div>
-
-            {/* RIGHT */}
-            <div className="order-1 relative mx-auto w-full max-w-xl lg:order-2">
-
-              {/* Blur */}
-              <div className="absolute -right-6 -top-6 h-28 w-28 rounded-full bg-[#DCE8D8] blur-2xl"></div>
-
-              {/* Image */}
-              <div className="relative overflow-hidden rounded-[32px] border-8 border-white shadow-[0_25px_70px_rgba(0,0,0,.15)]">
-
-                <Image
-                  src="/images/hero-taman-samping.jpg"
-                  alt="Hasil proyek SudutXora"
-                  width={720}
-                  height={900}
-                  priority
-                  className="
-              h-[320px]
-              w-full
-              object-cover
-              sm:h-[420px]
-              lg:h-[500px]
-              xl:h-[540px]
-            "
-                />
-
-                <div className="absolute inset-0 bg-gradient-to-t from-[#203321]/30 via-transparent to-transparent"></div>
-
-              </div>
+    {/* Small intro */}
+    <p className="-mt-7 mb-3 text-center text-[12px] font-medium uppercase tracking-[0.25em] text-[#7A8577] lg:text-left">
+      We don't just design
+    </p>
 
 
-              {/* Achievement Card */}
-              <div className="absolute bottom-4 left-5 right-5 rounded-3xl bg-white p-5 shadow-[0_20px_60px_rgba(0,0,0,.15)] backdrop-blur">
+    {/* Main headline */}
+    <h1 className="text-center lg:text-left">
 
-                <div className="flex items-center justify-between border-b border-gray-200 pb-4">
+      {/* BIG WORD */}
+      <span className="block text-[64px] font-black leading-[0.82] tracking-[-0.07em] text-[#203321] sm:text-[80px] lg:text-[88px] xl:text-[104px]">
+        Spaces.
+      </span>
 
-                  <div>
 
-                    <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-gray-500">
-                      Pencapaian
-                    </p>
+      {/* SECOND WORD */}
+      <span className="relative mt-3 inline-block text-[58px] font-black leading-[0.85] tracking-[-0.065em] text-[#486447] sm:text-[72px] lg:text-[82px] xl:text-[96px]">
 
-                    <h3 className="mt-2 text-xl font-bold text-[#203321] lg:text-2xl">
-                      Dipercaya Berbagai Klien
-                    </h3>
+        We Shape
 
-                  </div>
+        <span className="absolute -bottom-2 right-0 h-[5px] w-20 rotate-[-2deg] rounded-full bg-[#C9D8C3]"></span>
 
-                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#203321] text-2xl text-white">
-                    🏆
-                  </div>
+      </span>
 
-                </div>
 
-                <div className="mt-4 grid grid-cols-3 gap-3">
+      {/* ITALIC STATEMENT */}
+      <span className="mt-3 block text-[42px] font-medium leading-[0.95] tracking-[-0.045em] text-[#7A8577] sm:text-[52px] lg:text-[60px] xl:text-[68px]">
 
-                  <div className="text-center">
+        around
 
-                    <h4 className="text-2xl font-black text-[#203321] lg:text-3xl">
-                      250+
-                    </h4>
+        <span className="ml-2 font-serif italic text-[#203321]">
+          you.
+        </span>
 
-                    <p className="mt-1 text-xs text-gray-500 lg:text-sm">
-                      Project
-                    </p>
+      </span>
 
-                  </div>
+    </h1>
 
-                  <div className="border-x border-gray-200 text-center">
+  </div>
 
-                    <h4 className="text-2xl font-black text-[#203321] lg:text-3xl">
-                      250+
-                    </h4>
 
-                    <p className="mt-1 text-xs text-gray-500 lg:text-sm">
-                      Client
-                    </p>
+  {/* Description */}
+  <div className="relative mt-8 flex justify-center lg:justify-start">
 
-                  </div>
+    <p className="max-w-md text-center text-[15px] leading-7 text-gray-500 sm:text-base sm:leading-8 lg:text-left">
 
-                  <div className="text-center">
+      Dari lahan kosong hingga ruang impian,
+      kami menciptakan tempat yang
 
-                    <h4 className="text-2xl font-black text-[#203321] lg:text-3xl">
-                      15+
-                    </h4>
+      <span className="font-semibold text-[#203321]">
+        {" "}punya cerita.
+      </span>
 
-                    <p className="mt-1 text-xs text-gray-500 lg:text-sm">
-                      Kota
-                    </p>
+    </p>
 
-                  </div>
+  </div>
 
-                </div>
 
-              </div>
+  {/* ACTION AREA */}
+  <div className="relative mt-14 flex flex-col items-center gap-5 sm:flex-row lg:justify-start">
 
-            </div>
+    {/* Primary CTA */}
+    <a
+      href={whatsappLink}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="group relative flex items-center gap-4 overflow-hidden rounded-full bg-[#203321] py-2.5 pl-6 pr-2.5 !text-white shadow-[0_18px_45px_rgba(32,51,33,.18)] transition-all duration-500 hover:-translate-y-1 hover:bg-[#2C5F31] hover:shadow-[0_24px_55px_rgba(32,51,33,.26)]"
+    >
+
+      <span className="text-sm font-semibold">
+        Ceritakan Proyek Anda
+      </span>
+
+      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white text-lg text-[#203321] transition-transform duration-500 group-hover:translate-x-1">
+        ↗
+      </span>
+
+    </a>
+
+
+    {/* Portfolio */}
+    <Link
+      href="/portofolio"
+      className="group flex items-center gap-2 text-sm font-bold text-[#203321]"
+    >
+
+      <span className="border-b border-[#203321]/30 pb-1 transition-colors group-hover:border-[#486447]">
+        Explore our work
+      </span>
+
+      <span className="transition-transform duration-300 group-hover:translate-x-1">
+        →
+      </span>
+
+    </Link>
+
+  </div>
+
+  {/* Editorial Footer */}
+  <div className="pointer-events-none absolute bottom-32 left-0 hidden items-center gap-3 lg:flex">
+
+    <span className="text-[8px] font-bold uppercase tracking-[0.3em] text-[#AAB5A6]">
+      Design with intention
+    </span>
+
+    <span className="h-px w-16 bg-[#D9E2D6]"></span>
+
+  </div>
+
+</div>
+
+{/* RIGHT */}
+<div className="order-1 relative mx-auto w-full max-w-[600px] lg:order-2">
+
+  {/* Decorative Blur */}
+  <div className="pointer-events-none absolute -right-4 -top-5 h-20 w-20 rounded-full bg-[#DCE8D8] blur-2xl sm:-right-6 sm:-top-6 sm:h-28 sm:w-28 lg:-right-8 lg:-top-8 lg:h-32 lg:w-32"></div>
+
+  <div className="pointer-events-none absolute -bottom-5 -left-4 h-20 w-20 rounded-full bg-[#E8EEE4] blur-2xl sm:-bottom-8 sm:-left-6 sm:h-28 sm:w-28"></div>
+
+
+  {/* Decorative Number */}
+  <div className="pointer-events-none absolute -right-1 -top-7 z-20 hidden select-none text-[75px] font-black leading-none tracking-[-0.08em] text-[#203321]/[0.07] sm:block sm:text-[90px] lg:-right-2 lg:-top-9 lg:text-[105px]">
+    01
+  </div>
+
+
+  {/* Image Wrapper */}
+  <div className="relative mx-1 sm:mx-4 lg:mx-5 mt-2 lg:-mt-7">
+
+    {/* Offset Border */}
+    <div className="absolute -bottom-2.5 -left-2.5 h-full w-full rounded-[25px] border border-[#C9D8C3] sm:-bottom-3 sm:-left-3 sm:rounded-[30px] lg:-bottom-4 lg:-left-4 lg:rounded-[34px]"></div>
+
+
+    {/* Image */}
+    <div className="group relative overflow-hidden rounded-[24px] border-4 border-white bg-[#203321] shadow-[0_20px_55px_rgba(32,51,33,.18)] sm:rounded-[28px] sm:border-[5px] sm:shadow-[0_25px_65px_rgba(32,51,33,.19)] lg:rounded-[32px] lg:border-[6px] lg:shadow-[0_30px_80px_rgba(32,51,33,.20)]">
+
+      <Image
+        src="/images/taman.jpeg"
+        alt="Taman Rumah Tropis"
+        width={720}
+        height={900}
+        priority
+        sizes="(max-width: 640px) 94vw, (max-width: 1024px) 85vw, 600px"
+        className="h-[330px] w-full object-cover transition-transform duration-700 group-hover:scale-[1.03] sm:h-[400px] md:h-[430px] lg:h-[470px] xl:h-[490px]"
+      />
+
+      {/* Gradient */}
+      <div className="absolute inset-0 bg-gradient-to-t from-[#142116]/75 via-transparent to-[#203321]/5"></div>
+
+
+      {/* Selected Work */}
+      <div className="absolute left-3 top-3 flex items-center gap-1.5 rounded-full border border-white/20 bg-[#203321]/65 px-2.5 py-1.5 text-[7px] font-bold uppercase tracking-[0.2em] !text-white backdrop-blur-md sm:left-4 sm:top-4 sm:px-3 sm:py-2 sm:text-[8px] lg:left-5 lg:top-5 lg:text-[9px]">
+
+        <span className="h-1.5 w-1.5 rounded-full bg-[#C9D8C3]"></span>
+
+        Taman Rumah Tropis
+
+      </div>
+
+
+      {/* Image Caption */}
+      <div className="absolute bottom-3 left-3 right-3 flex items-end justify-between sm:bottom-4 sm:left-4 sm:right-4 lg:bottom-5 lg:left-5 lg:right-5">
+
+        <div>
+
+          <p className="mb-0.5 text-[7px] font-semibold uppercase tracking-[0.2em] !text-white/60 sm:text-[8px] lg:text-[9px]">
+            Landscape Project
+          </p>
+
+          <h3 className="text-base font-bold !text-white sm:text-lg lg:text-2xl">
+            Ruang yang Bernapas
+          </h3>
+
+        </div>
+
+
+        <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/30 bg-white/10 text-sm !text-white backdrop-blur-md transition-all duration-300 group-hover:bg-white group-hover:!text-[#203321] sm:h-10 sm:w-10 sm:text-base lg:h-11 lg:w-11 lg:text-xl">
+          ↗
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  {/* Floating Stats Card */}
+  <div className="absolute -bottom-5 left-2 z-30 w-[calc(100%-16px)] sm:-bottom-6 sm:left-6 sm:w-[370px] lg:-bottom-7 lg:left-8 lg:w-[390px]">
+
+    <div className="rounded-[20px] border border-white/80 bg-white/95 p-3.5 shadow-[0_18px_50px_rgba(32,51,33,.16)] backdrop-blur-xl sm:rounded-[23px] sm:p-4 lg:rounded-[26px] lg:p-5">
+
+      {/* Header */}
+      <div className="flex items-center justify-between">
+
+        <div>
+
+          <p className="text-[7px] font-bold uppercase tracking-[0.22em] text-[#8A9586] sm:text-[8px] lg:text-[9px]">
+            Our Track Record
+          </p>
+
+          <h3 className="mt-0.5 text-sm font-black tracking-tight text-[#203321] sm:text-base lg:mt-1 lg:text-lg">
+            Built With Purpose.
+          </h3>
+
+        </div>
+
+
+        <div className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#EEF3EB] text-sm text-[#486447] sm:h-9 sm:w-9 sm:text-base lg:h-11 lg:w-11 lg:rounded-2xl lg:text-lg">
+          ✦
+        </div>
+
+      </div>
+
+
+      {/* Stats */}
+      <div className="mt-3 grid grid-cols-3 border-t border-gray-100 pt-3 sm:mt-4 sm:pt-3.5 lg:mt-5 lg:pt-4">
+
+        <div>
+
+          <p className="text-xl font-black tracking-[-0.04em] text-[#203321] sm:text-2xl">
+            20+
+          </p>
+
+          <p className="mt-0.5 text-[7px] font-semibold uppercase tracking-[0.12em] text-gray-400 sm:text-[8px] lg:text-[9px]">
+            Projects
+          </p>
+
+        </div>
+
+
+        <div className="border-x border-gray-100 pl-3 sm:pl-4">
+
+          <p className="text-xl font-black tracking-[-0.04em] text-[#203321] sm:text-2xl">
+            20+
+          </p>
+
+          <p className="mt-0.5 text-[7px] font-semibold uppercase tracking-[0.12em] text-gray-400 sm:text-[8px] lg:text-[9px]">
+            Clients
+          </p>
+
+        </div>
+
+
+        <div className="pl-3 sm:pl-4">
+
+          <p className="text-xl font-black tracking-[-0.04em] text-[#203321] sm:text-2xl">
+            5+
+          </p>
+
+          <p className="mt-0.5 text-[7px] font-semibold uppercase tracking-[0.12em] text-gray-400 sm:text-[8px] lg:text-[9px]">
+            Cities
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  {/* Floating City Badge */}
+  <div className="absolute right-0 top-[42%] z-30 hidden sm:block lg:-right-2">
+
+    <div className="flex h-14 w-14 rotate-6 items-center justify-center rounded-full border border-white bg-[#203321] text-center shadow-[0_12px_35px_rgba(32,51,33,.20)] sm:h-16 sm:w-16 lg:h-20 lg:w-20">
+
+      <div>
+
+        <p className="text-sm font-black leading-none !text-white sm:text-base lg:text-lg">
+          5+
+        </p>
+
+        <p className="mt-0.5 text-[6px] font-bold uppercase tracking-[0.12em] !text-white/60 sm:text-[7px]">
+          Cities
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
 
           </div>
 
@@ -382,96 +497,116 @@ export default function HomePage() {
 
       </section>
 
-      {/* ====================== ALUR PROYEK ====================== */}
-      <section className="bg-white py-16 lg:py-20">
+{/* ====================== ALUR PROYEK ====================== */}
 
-        <div className="container-site">
+<section className="bg-white py-12 lg:py-14">
+  <div className="container-site">
 
-          {/* Heading */}
-          <div className="mx-auto max-w-3xl text-center">
+    {/* Heading */}
+    <div className="mx-auto max-w-2xl text-center">
+      <span className="inline-flex rounded-full bg-[#EEF3EC] px-4 py-1.5 text-[11px] font-bold uppercase tracking-[0.28em] text-[#203321]">
+        Project Workflow
+      </span>
 
-            <span className="inline-block rounded-full bg-[#EEF3EC] px-4 py-2 text-xs font-bold uppercase tracking-[0.3em] text-[#203321] sm:px-5 sm:text-sm">
-              Project Workflow
-            </span>
+      <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#203321] sm:text-4xl lg:text-[42px]">
+        Alur Pengerjaan Proyek
+      </h2>
 
-            <h2 className="mt-4 text-3xl font-extrabold text-[#203321] sm:text-4xl lg:text-5xl">
-              Alur Pengerjaan Proyek
-            </h2>
+      <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-gray-500 lg:text-[15px]">
+        Proses kerja yang terstruktur dari konsultasi hingga proyek selesai,
+        agar setiap tahap berjalan jelas dan transparan.
+      </p>
+    </div>
 
-            <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-gray-600 lg:text-lg">
-              Setiap proyek dikerjakan melalui tahapan yang jelas, mulai dari
-              konsultasi hingga serah terima. Proses yang terstruktur memastikan
-              pekerjaan berjalan transparan, tepat waktu, dan sesuai harapan Anda.
-            </p>
+    {/* Workflow */}
+    <div className="relative mt-10 lg:mt-12">
 
-          </div>
+      {/* Desktop connecting line */}
+      <div className="absolute left-[8%] right-[8%] top-[43px] hidden h-px bg-[#DDE4DA] xl:block" />
 
-          {/* Flow */}
-          <div className="relative mt-14 lg:mt-16">
+      <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-6 xl:gap-0">
 
-            {/* Garis */}
-            <div className="absolute left-0 right-0 top-12 hidden h-[2px] bg-[#E4E8E1] xl:block"></div>
+        {projectFlow.map((item, index) => (
 
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+          <div
+            key={item.number}
+            className="group relative flex items-start xl:block xl:px-3"
+          >
 
-              {projectFlow.map((item) => (
+            {/* Mobile / Tablet Arrow */}
+            {index > 0 && (
+              <div className="absolute -top-5 left-1/2 hidden -translate-x-1/2 text-xl text-[#A8B5A5] md:block xl:hidden">
+                ↓
+              </div>
+            )}
 
-                <article
-                  key={item.number}
-                  className="
-              group
-              relative
-              rounded-3xl
-              border
-              border-[#E5E8E4]
-              bg-[#FAFAF8]
-              p-6
-              transition-all
-              duration-500
-              hover:-translate-y-2
-              hover:border-[#203321]
-              hover:bg-[#203321]
-              hover:shadow-2xl
-            "
-                >
+            {/* Number + Icon */}
+            <div className="relative z-10 flex shrink-0 flex-col items-center">
 
-                  {/* Header */}
-                  <div className="flex items-center justify-between">
+              <div
+                className="
+                  flex h-[68px] w-[68px] items-center justify-center
+                  rounded-[22px]
+                  border border-[#DDE5D9]
+                  bg-white
+                  text-2xl text-[#203321]
+                  shadow-[0_8px_25px_rgba(32,51,33,0.08)]
+                  transition-all duration-300
+                  group-hover:-translate-y-1
+                  group-hover:border-[#203321]
+                  group-hover:bg-[#203321]
+                  group-hover:text-white
+                  group-hover:shadow-[0_12px_30px_rgba(32,51,33,0.18)]
+                "
+              >
+                {item.icon}
+              </div>
 
-                    <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-[#203321] text-2xl text-white transition duration-300 group-hover:bg-white group-hover:text-[#203321]">
-                      {item.icon}
-                    </div>
-
-                    <span className="text-5xl font-black text-[#E8ECE7] transition duration-300 group-hover:text-[#5F7C63]">
-                      {item.number}
-                    </span>
-
-                  </div>
-
-                  {/* Title */}
-                  <h3 className="mt-6 text-xl font-bold text-[#203321] transition duration-300 group-hover:text-white">
-                    {item.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="mt-3 text-[15px] leading-7 text-gray-600 transition duration-300 group-hover:text-gray-200">
-                    {item.description}
-                  </p>
-
-                  {/* Line */}
-                  <div className="mt-6 h-[2px] w-12 rounded-full bg-[#203321] transition-all duration-300 group-hover:w-20 group-hover:bg-white"></div>
-
-                </article>
-
-              ))}
+              {/* Number */}
+              <span className="mt-2 text-[10px] font-black tracking-[0.2em] text-[#A2AEA0]">
+                STEP {item.number}
+              </span>
 
             </div>
 
+            {/* Content */}
+            <div className="ml-5 pt-1 text-left xl:ml-0 xl:pt-5 xl:text-center">
+
+              <h3 className="text-base font-bold text-[#203321] lg:text-[17px]">
+                {item.title}
+              </h3>
+
+              <p className="mt-1.5 text-[13px] leading-5 text-gray-500 xl:mx-auto xl:max-w-[155px]">
+                {item.description}
+              </p>
+
+            </div>
+
+            {/* Desktop Arrow */}
+            {index < projectFlow.length - 1 && (
+              <div className="absolute right-[-5px] top-[31px] z-20 hidden xl:block">
+                <div className="flex h-6 w-6 items-center justify-center rounded-full border border-[#DDE4DA] bg-white text-sm text-[#6F806E] transition-all duration-300 group-hover:border-[#203321] group-hover:bg-[#203321] group-hover:text-white">
+                  →
+                </div>
+              </div>
+            )}
+
           </div>
 
-        </div>
+        ))}
 
-      </section>
+      </div>
+    </div>
+
+    {/* Bottom mini indicator */}
+    <div className="mt-8 flex items-center justify-center gap-2 text-[10px] font-semibold uppercase tracking-[0.25em] text-[#9AA699]">
+      <span className="h-px w-8 bg-[#DDE4DA]" />
+      From Idea to Completion
+      <span className="h-px w-8 bg-[#DDE4DA]" />
+    </div>
+
+  </div>
+</section>
 
 
 {/* ====================== SOLUSI PROFESIONAL ====================== */}
