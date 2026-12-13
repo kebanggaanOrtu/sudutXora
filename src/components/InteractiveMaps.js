@@ -22,36 +22,28 @@ const projectLocations = [
         service: "Landscape Design",
     },
     {
-        city: "Bukittinggi",
-        province: "Sumatera Barat",
-        lat: -0.305,
-        lng: 100.37,
+        city: "Bogor",
+        province: "Jawa Barat",
+        lat: -6.5736,
+        lng: 106.7350,
         total: 10,
         service: "Landscape",
     },
     {
-        city: "Pekanbaru",
-        province: "Riau",
-        lat: 0.507,
-        lng: 101.447,
+        city: "Jakarta",
+        province: "DKI Jakarta",
+        lat: -6.2088,
+        lng: 106.8456,
         total: 8,
         service: "Garden Construction",
     },
     {
-        city: "Jambi",
-        province: "Jambi",
-        lat: -1.61,
-        lng: 103.61,
+        city: "Lampung",
+        province: "Lampung",
+        lat: -5.45,
+        lng: 105.2667,
         total: 5,
         service: "Maintenance",
-    },
-    {
-        city: "Palembang",
-        province: "Sumatera Selatan",
-        lat: -2.99,
-        lng: 104.756,
-        total: 9,
-        service: "Landscape",
     },
 ];
 
@@ -366,7 +358,7 @@ export default function InteractiveMaps() {
                 SECTION
             ================================================= */}
 
-            <section className="bg-[#F8F7F4] py-20 sm:py-24 lg:py-28">
+            <section className="bg-[#F8F7F4] py-12 sm:py-14 lg:py-16">
 
                 {/* =================================================
                     HEADING
@@ -374,16 +366,14 @@ export default function InteractiveMaps() {
 
                 <div className="container-site">
 
-                    <div className="mx-auto mb-12 max-w-4xl text-center sm:mb-16">
+                    <div className="mx-auto mb-12 max-w-5xl text-center sm:mb-16">
 
-                        <span className="inline-flex rounded-full bg-[#EEF4EA] px-5 py-2 text-sm font-semibold text-[#203321]">
+                        <span className="inline-flex rounded-full bg-[#e0e6dc] px-4 py-1.5 text-[12px] font-bold uppercase tracking-[0.22em] text-[#203321]">
                             Area Pengerjaan
                         </span>
 
-                        <h2 className="mt-5 text-3xl font-black leading-tight text-[#203321] sm:text-4xl md:text-5xl lg:text-6xl">
-
+                        <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-[#203321] sm:text-4xl lg:text-5xl">
                             Jejak Proyek Kami
-
                             <br className="hidden sm:block" />
 
                             <span className="sm:hidden">
@@ -394,7 +384,7 @@ export default function InteractiveMaps() {
 
                         </h2>
 
-                        <p className="mx-auto mt-5 max-w-3xl text-base leading-7 text-gray-600 sm:mt-6 sm:text-lg sm:leading-9">
+                        <p className="mx-auto mt-4 max-w-3xl text-[16px] leading-7 text-gray-600 sm:text-[17px] sm:leading-8 lg:text-[18px] lg:leading-8">
 
                             SudutXora telah dipercaya mengerjakan
                             berbagai proyek landscape, taman,
@@ -467,17 +457,17 @@ export default function InteractiveMaps() {
             TOTAL PROJECT
         ================================================= */}
 
-                            <div className="flex-1 border-b border-[#E8ECE5] p-5 sm:p-6 xl:p-4">
+                            <div className="flex-1 border-b border-[#E8ECE5] p-5 sm:p-6 xl:p-3">
 
-                                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#6E7A69]">
+                                <p className="pt-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#6E7A69]">
                                     Total Project
                                 </p>
 
                                 <h3 className=" text-3xl font-black text-[#203321] sm:text-4xl xl:text-4xl">
-                                    250+
+                                    20+
                                 </h3>
 
-                                <p className=" text-sm leading-6 text-gray-600">
+                                <p className="text-[15px] leading-6.5 text-gray-600">
                                     Berbagai proyek landscape,
                                     taman, arsitektur, interior,
                                     dan konstruksi.
@@ -490,17 +480,17 @@ export default function InteractiveMaps() {
             KOTA
         ================================================= */}
 
-                            <div className="flex-1 border-b border-[#E8ECE5] p-5 sm:p-6 xl:p-4">
+                            <div className="flex-1 border-b border-[#E8ECE5] p-5 sm:p-6 xl:p-3">
 
-                                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#6E7A69]">
+                                <p className="pt-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#6E7A69]">
                                     Kota
                                 </p>
 
                                 <h3 className=" text-3xl font-black text-[#203321] sm:text-4xl xl:text-4xl">
-                                    18+
+                                    5+
                                 </h3>
 
-                                <p className=" text-sm leading-6 text-gray-600">
+                                <p className="text-[15px] leading-6.5 text-gray-600">
                                     Proyek tersebar di berbagai
                                     kota di Pulau Sumatera.
                                 </p>
@@ -517,7 +507,7 @@ export default function InteractiveMaps() {
 
                                 <div>
 
-                                    <span className="inline-flex rounded-full bg-white/10 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.15em] text-green-100">
+                                    <span className="inline-flex rounded-full bg-white/10 px-3 py-1.5 text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.15em] text-green-100">
                                         Siap Membantu
                                     </span>
 
@@ -525,7 +515,7 @@ export default function InteractiveMaps() {
                                         Proyek Anda Berikutnya?
                                     </h3>
 
-                                    <p className="mt-3 text-sm leading-6 text-green-100">
+                                    <p className="mt-3 text-[15px] leading-6.5 text-green-100">
                                         Kami siap membantu mulai dari
                                         konsultasi, desain, pembangunan
                                         hingga maintenance.
@@ -554,9 +544,10 @@ export default function InteractiveMaps() {
 
                     <div className="mt-6 rounded-[28px] border border-[#E3E8E0] bg-white p-6 shadow-sm sm:p-6">
 
-                        <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+                        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
 
-                            <div>
+                            <div className="w-1/2">
+
 
                                 <h3 className="text-xl font-bold text-[#203321] sm:text-2xl">
                                     Area Layanan
@@ -574,12 +565,9 @@ export default function InteractiveMaps() {
                                 {[
                                     "Padang",
                                     "Dharmasraya",
-                                    "Bukittinggi",
-                                    "Solok",
-                                    "Payakumbuh",
-                                    "Pekanbaru",
-                                    "Jambi",
-                                    "Palembang",
+                                    "Bogor",
+                                    "Jakarta",
+                                    "Lampung",
                                 ].map((city) => (
                                     <span
                                         key={city}
