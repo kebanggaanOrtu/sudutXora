@@ -1038,12 +1038,16 @@ export default function HomePage() {
         </div>
       </section>
 
+
       {/* TESTIMONI */}
       <section className="section-padding bg-white">
         <div className="container-site">
+
           {/* Header */}
           <div className="mx-auto max-w-3xl text-center">
-            <p className="section-label">Testimoni pelanggan</p>
+            <p className="section-label">
+              Testimoni pelanggan
+            </p>
 
             <h2 className="section-title">
               Pengalaman pelanggan menggunakan layanan kami
@@ -1067,7 +1071,7 @@ export default function HomePage() {
                 <article
                   key={testimonial.id}
                   className="
-              w-[88%] shrink-0 snap-center
+              flex w-[88%] shrink-0 snap-center flex-col
               rounded-2xl border border-gray-200
               bg-gray-50 p-5
               sm:w-[70%]
@@ -1086,11 +1090,11 @@ export default function HomePage() {
                   </p>
 
                   {/* Message */}
-                  <blockquote className="mt-4 text-base leading-7 text-gray-700 lg:text-lg lg:leading-8">
+                  <blockquote className="mt-4 flex-1 text-base leading-7 text-gray-700 lg:text-lg lg:leading-8">
                     "{testimonial.message}"
                   </blockquote>
 
-                  {/* Customer */}
+                  {/* Customer Info */}
                   <div className="mt-6 border-t border-gray-200 pt-4">
                     <p className="text-lg font-extrabold text-gray-950">
                       {testimonial.name}
@@ -1109,8 +1113,10 @@ export default function HomePage() {
           <p className="mt-2 text-center text-xs font-medium text-gray-400 md:text-sm">
             Geser untuk melihat testimoni lainnya →
           </p>
+
         </div>
       </section>
+
       {/* FAQ */}
       <FAQ />
 
