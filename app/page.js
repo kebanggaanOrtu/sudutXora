@@ -18,7 +18,7 @@ import {
   PiWrench,
 } from "react-icons/pi";
 import InteractiveMaps from "@/components/InteractiveMaps";
-import FAQ from "@/components/faq";
+import FAQ from "/src/components/Faq";
 // import heroSession from "@/home/heroSession";
 // import projectWorkflow from "@/home/projectWorkflow";
 
