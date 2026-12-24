@@ -7,12 +7,12 @@ const landscapeServices = [
     number: "01",
     title: "Desain Landscape Residential",
     description:
-      "Layanan desain landscape untuk hunian yang dirancang sesuai karakter rumah, kondisi lahan, dan gaya hidup penghuninya.",
+      "Desain landscape untuk hunian yang disesuaikan dengan karakter rumah, kondisi lahan, dan gaya hidup penghuninya.",
     suitableFor: [
-      "Ingin memiliki taman yang sesuai dengan karakter rumah dan gaya hidup.",
-      "Memiliki lahan kosong tetapi belum tahu bagaimana mengolahnya menjadi ruang luar yang menarik.",
+      "Ingin memiliki taman sesuai karakter rumah dan gaya hidup.",
+      "Memiliki lahan kosong yang ingin diolah menjadi ruang luar menarik.",
       "Ingin memperbaiki atau memperbarui taman yang sudah ada.",
-      "Membutuhkan desain taman yang disesuaikan dengan ukuran, kondisi lahan, dan kebutuhan penghuni.",
+      "Membutuhkan desain taman sesuai ukuran, kondisi lahan, dan kebutuhan penghuni.",
     ],
   },
   {
@@ -20,12 +20,12 @@ const landscapeServices = [
     number: "02",
     title: "Desain Landscape Commercial",
     description:
-      "Layanan desain landscape untuk area komersial yang mendukung identitas bisnis, daya tarik visual, dan kenyamanan pengunjung.",
+      "Desain landscape untuk area komersial yang mendukung identitas bisnis, daya tarik visual, dan kenyamanan pengunjung.",
     suitableFor: [
-      "Ingin menciptakan ruang luar yang menarik untuk café, restoran, kantor, atau area komersial.",
-      "Membutuhkan landscape yang dapat meningkatkan daya tarik dan identitas bisnis.",
+      "Ingin menciptakan ruang luar untuk café, restoran, kantor, atau area komersial.",
+      "Membutuhkan landscape yang meningkatkan daya tarik dan identitas bisnis.",
       "Memiliki area luar yang belum dimanfaatkan secara optimal.",
-      "Membutuhkan desain landscape yang mendukung aktivitas dan pengalaman pengunjung.",
+      "Membutuhkan desain yang mendukung aktivitas dan pengalaman pengunjung.",
     ],
   },
   {
@@ -33,12 +33,12 @@ const landscapeServices = [
     number: "03",
     title: "Desain Landscape Resort & Hospitality",
     description:
-      "Layanan perencanaan landscape untuk hotel, resort, villa, dan fasilitas hospitality dengan memperhatikan pengalaman serta kenyamanan pengunjung.",
+      "Perencanaan landscape untuk hotel, resort, villa, dan fasilitas hospitality dengan memperhatikan pengalaman serta kenyamanan pengunjung.",
     suitableFor: [
-      "Ingin mengembangkan landscape untuk hotel, resort, villa, atau retreat.",
-      "Membutuhkan ruang luar yang memberikan pengalaman dan suasana khas bagi pengunjung.",
-      "Ingin mengintegrasikan taman, area rekreasi, kolam, dan ruang luar lainnya secara harmonis.",
-      "Membutuhkan konsep landscape yang sesuai dengan karakter lokasi dan konsep hospitality.",
+      "Ingin mengembangkan landscape hotel, resort, villa, atau retreat.",
+      "Membutuhkan ruang luar dengan pengalaman dan suasana khas.",
+      "Ingin mengintegrasikan taman, area rekreasi, kolam, dan ruang luar.",
+      "Membutuhkan konsep landscape sesuai karakter lokasi dan hospitality.",
     ],
   },
   {
@@ -46,12 +46,12 @@ const landscapeServices = [
     number: "04",
     title: "Desain Landscape Tourism & Agrotourism",
     description:
-      "Layanan pengembangan landscape untuk kawasan wisata berbasis alam, pertanian, dan perkebunan dengan mengintegrasikan unsur rekreasi dan edukasi.",
+      "Pengembangan landscape untuk kawasan wisata berbasis alam, pertanian, dan perkebunan dengan mengintegrasikan unsur rekreasi dan edukasi.",
     suitableFor: [
       "Ingin mengembangkan lahan menjadi destinasi wisata berbasis alam.",
-      "Memiliki lahan pertanian, perkebunan, atau area alami yang ingin dikembangkan sebagai agrowisata.",
-      "Membutuhkan konsep ruang luar yang menarik sekaligus memberikan pengalaman bagi pengunjung.",
-      "Ingin mengintegrasikan lanskap, aktivitas, edukasi, rekreasi, dan karakter alam setempat.",
+      "Memiliki lahan pertanian atau perkebunan untuk dikembangkan sebagai agrowisata.",
+      "Membutuhkan ruang luar yang menarik dan memberikan pengalaman bagi pengunjung.",
+      "Ingin mengintegrasikan lanskap, edukasi, rekreasi, dan karakter alam setempat.",
     ],
   },
   {
@@ -59,12 +59,12 @@ const landscapeServices = [
     number: "05",
     title: "Desain Landscape Public Space",
     description:
-      "Layanan desain ruang terbuka publik yang dirancang untuk mendukung interaksi sosial, kenyamanan, dan aktivitas masyarakat.",
+      "Desain ruang terbuka publik untuk mendukung interaksi sosial, kenyamanan, dan aktivitas masyarakat.",
     suitableFor: [
       "Ingin menciptakan taman atau ruang publik yang nyaman dan menarik.",
-      "Membutuhkan desain untuk taman kota, plaza, pedestrian, atau ruang terbuka masyarakat.",
-      "Ingin meningkatkan kualitas ruang terbuka di suatu kawasan.",
-      "Membutuhkan landscape yang dapat mendukung interaksi sosial, rekreasi, dan aktivitas masyarakat.",
+      "Membutuhkan desain taman kota, plaza, pedestrian, atau ruang terbuka.",
+      "Ingin meningkatkan kualitas ruang terbuka suatu kawasan.",
+      "Membutuhkan landscape untuk interaksi sosial dan aktivitas masyarakat.",
     ],
   },
   {
@@ -72,12 +72,12 @@ const landscapeServices = [
     number: "06",
     title: "Desain Landscape Recreational",
     description:
-      "Layanan perencanaan ruang luar untuk berbagai aktivitas rekreasi, olahraga, bermain, dan bersantai.",
+      "Perencanaan ruang luar untuk berbagai aktivitas rekreasi, olahraga, bermain, dan bersantai.",
     suitableFor: [
-      "Ingin menciptakan ruang luar untuk bermain, berolahraga, bersantai, atau berekreasi.",
-      "Membutuhkan desain playground, picnic area, outdoor activity, atau recreational garden.",
-      "Ingin mengoptimalkan lahan untuk berbagai aktivitas luar ruang.",
-      "Membutuhkan landscape yang aman, nyaman, dan menarik bagi berbagai kelompok pengguna.",
+      "Ingin menciptakan ruang luar untuk bermain, berolahraga, atau bersantai.",
+      "Membutuhkan desain playground, picnic area, atau recreational garden.",
+      "Ingin mengoptimalkan lahan untuk aktivitas luar ruang.",
+      "Membutuhkan landscape yang aman dan nyaman bagi berbagai kelompok pengguna.",
     ],
   },
   {
@@ -85,12 +85,12 @@ const landscapeServices = [
     number: "07",
     title: "Desain Landscape Waterfront",
     description:
-      "Layanan desain landscape untuk kawasan tepi air dengan mengintegrasikan elemen air, aktivitas manusia, dan karakter lingkungan sekitar.",
+      "Desain landscape kawasan tepi air dengan mengintegrasikan elemen air, aktivitas manusia, dan karakter lingkungan sekitar.",
     suitableFor: [
       "Memiliki lahan di sekitar danau, sungai, kolam, atau area pesisir.",
-      "Ingin mengembangkan area waterfront menjadi ruang yang menarik dan fungsional.",
+      "Ingin mengembangkan area waterfront menjadi ruang menarik dan fungsional.",
       "Membutuhkan desain yang menghubungkan aktivitas manusia dengan elemen air.",
-      "Ingin menciptakan ruang rekreasi, relaksasi, atau aktivitas publik dengan karakter waterfront.",
+      "Ingin menciptakan ruang rekreasi, relaksasi, atau aktivitas publik.",
     ],
   },
   {
@@ -98,12 +98,12 @@ const landscapeServices = [
     number: "08",
     title: "Desain Landscape Ecological",
     description:
-      "Layanan perencanaan landscape yang memperhatikan keseimbangan lingkungan, kondisi alami, dan keberlanjutan ekosistem.",
+      "Perencanaan landscape yang memperhatikan keseimbangan lingkungan, kondisi alami, dan keberlanjutan ekosistem.",
     suitableFor: [
-      "Ingin menciptakan landscape yang lebih selaras dengan kondisi alami lingkungan.",
-      "Memiliki lahan dengan karakter ekologis atau vegetasi alami yang ingin dipertahankan.",
-      "Membutuhkan desain yang memperhatikan biodiversitas, air, tanah, dan iklim setempat.",
-      "Ingin mengembangkan ruang hijau yang tidak hanya indah tetapi juga memiliki nilai ekologis.",
+      "Ingin menciptakan landscape yang selaras dengan kondisi alami lingkungan.",
+      "Memiliki lahan dengan karakter ekologis atau vegetasi alami.",
+      "Membutuhkan desain yang memperhatikan biodiversitas, air, tanah, dan iklim.",
+      "Ingin mengembangkan ruang hijau dengan nilai ekologis.",
     ],
   },
   {
@@ -111,12 +111,12 @@ const landscapeServices = [
     number: "09",
     title: "Desain Garden & Landscape Styling",
     description:
-      "Layanan desain taman berdasarkan karakter visual, gaya, suasana, serta preferensi estetika yang diinginkan.",
+      "Desain taman berdasarkan karakter visual, gaya, suasana, serta preferensi estetika yang diinginkan.",
     suitableFor: [
       "Menginginkan taman dengan karakter atau gaya tertentu.",
-      "Menyukai konsep Tropical, Minimalist, Japanese, Dry, Mediterranean, Islamic, Contemporary, atau gaya lainnya.",
-      "Ingin menciptakan suasana tertentu melalui kombinasi tanaman, ruang, material, dan elemen landscape.",
-      "Membutuhkan desain taman yang memiliki karakter visual yang kuat dan sesuai dengan preferensi pribadi.",
+      "Menyukai konsep Tropical, Minimalist, Japanese, Dry, Mediterranean, atau Contemporary.",
+      "Ingin menciptakan suasana melalui kombinasi tanaman, ruang, dan material.",
+      "Membutuhkan desain taman dengan karakter visual yang kuat.",
     ],
   },
   {
@@ -124,145 +124,127 @@ const landscapeServices = [
     number: "10",
     title: "Masterplan Landscape",
     description:
-      "Layanan perencanaan landscape secara menyeluruh untuk kawasan dengan mempertimbangkan pembagian fungsi ruang, konektivitas, dan pengembangan jangka panjang.",
+      "Perencanaan landscape kawasan secara menyeluruh dengan mempertimbangkan pembagian fungsi ruang, konektivitas, dan pengembangan jangka panjang.",
     suitableFor: [
-      "Memiliki lahan yang luas dan ingin mengembangkannya secara menyeluruh.",
-      "Membutuhkan perencanaan landscape untuk kawasan perumahan, resort, wisata, agrowisata, atau mixed-use development.",
-      "Ingin menentukan pembagian fungsi ruang, jaringan pedestrian, ruang terbuka hijau, dan area aktivitas.",
-      "Membutuhkan konsep landscape yang terintegrasi dengan pengembangan kawasan secara keseluruhan.",
+      "Memiliki lahan luas yang ingin dikembangkan secara menyeluruh.",
+      "Membutuhkan perencanaan landscape perumahan, resort, wisata, atau mixed-use.",
+      "Ingin menentukan fungsi ruang, pedestrian, ruang terbuka hijau, dan area aktivitas.",
+      "Membutuhkan konsep landscape terintegrasi dengan pengembangan kawasan.",
     ],
   },
 ];
 
 function SubServiceCard({ service }) {
+  const whatsappMessage = encodeURIComponent(
+    `Halo, saya tertarik dengan layanan ${service.title}. Saya ingin berkonsultasi lebih lanjut mengenai layanan tersebut.`
+  );
+
   return (
-    <article className="group flex h-full flex-col rounded-3xl border border-gray-200 bg-white p-6 transition duration-300 hover:-translate-y-1 hover:border-green-700 hover:shadow-xl sm:p-8">
-      <div className="mb-6 flex items-center justify-between">
-        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-green-100 text-sm font-extrabold text-green-900">
+    <article className="group flex h-full flex-col rounded-2xl border border-gray-200 bg-white p-4 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-green-800/40 hover:shadow-lg sm:p-5">
+      {/* NUMBER */}
+      <div className="mb-4 flex items-center justify-between">
+        <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-green-950 text-sm font-bold text-white">
           {service.number}
         </span>
 
-        <span className="text-xs font-bold uppercase tracking-widest text-gray-400">
+        <span className="text-[10px] font-bold uppercase tracking-[0.16em] text-gray-400">
           Landscape
         </span>
       </div>
 
-      <h3 className="text-xl font-extrabold leading-snug text-green-950 sm:text-2xl">
+      {/* TITLE */}
+      <h3 className="text-lg font-bold leading-snug tracking-tight text-gray-950 sm:text-xl">
         {service.title}
       </h3>
 
-      <p className="mt-4 text-base leading-8 text-gray-600">
+      {/* DESCRIPTION */}
+      <p className="mt-3 text-sm leading-6 text-gray-600">
         {service.description}
       </p>
 
-      <div className="my-7 h-px bg-gray-200" />
+      <div className="my-4 h-px bg-gray-100" />
 
-      <h4 className="text-base font-extrabold text-green-950">
-        Layanan ini cocok untuk Anda yang:
-      </h4>
+      {/* SUITABLE FOR */}
+      <div className="mb-4">
+        <h4 className="text-sm font-bold text-gray-900">
+          Layanan ini cocok jika Anda:
+        </h4>
 
-      <ul className="mb-4 mt-5 space-y-4">
-        {service.suitableFor.map((item, index) => (
-          <li key={index} className="flex items-start gap-3">
-            <span className="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-100 text-xs font-bold text-green-800">
-              ✓
-            </span>
+        <ul className="mt-3 space-y-2.5">
+          {service.suitableFor.map((item) => (
+            <li
+              key={item}
+              className="flex items-start gap-2.5 text-sm leading-6 text-gray-600"
+            >
+              <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-100 text-xs font-bold text-green-800">
+                ✓
+              </span>
 
-            <span className="text-base leading-7 text-gray-600">
-              {item}
-            </span>
-          </li>
-        ))}
-      </ul>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
 
+      {/* CTA */}
       <a
-        href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
-          `Halo, saya tertarik dengan layanan ${service.title}. Saya ingin mengetahui informasi lebih lanjut.`
-        )}`}
+        href={`https://wa.me/${siteConfig.whatsappNumber}?text=${whatsappMessage}`}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-auto inline-flex min-h-12 items-center justify-center rounded-xl border-2 border-green-800 px-5 py-3 text-base font-bold text-green-900 transition hover:bg-green-900 hover:text-white"
+        className="mt-auto inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl border border-green-900 px-3 py-2.5 text-sm font-bold text-green-950 transition-all duration-300 hover:bg-green-950 hover:!text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-700 focus-visible:ring-offset-2"
       >
         Konsultasikan layanan
-        <span className="ml-2">→</span>
+        <span className="text-lg transition-transform group-hover:translate-x-1">
+          →
+        </span>
       </a>
     </article>
   );
 }
 
-export default function LandscapeCard({ open, onToggle }) {
+export default function LandscapeCard({ open }) {
   return (
-    <div className="overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-sm transition hover:shadow-lg">
-      {/* HEADER */}
-      <button
-        type="button"
-        onClick={onToggle}
-        aria-expanded={open}
-        className="flex w-full cursor-pointer flex-col gap-6 p-6 text-left transition hover:bg-gray-50 sm:flex-row sm:items-center sm:justify-between sm:p-9"
-      >
-        <div className="flex items-start gap-5">
-          <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-green-950 text-2xl text-white sm:h-20 sm:w-20 sm:text-3xl">
-            <span>🌿</span>
-          </div>
+    <section
+      id="landscape-subservices"
+      hidden={!open}
+      className="w-full"
+    >
+      {/* SERVICE CARDS */}
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
+        {landscapeServices.map((service) => (
+          <SubServiceCard
+            key={service.id}
+            service={service}
+          />
+        ))}
+      </div>
 
+      {/* BOTTOM CONSULTATION */}
+      <div className="mt-5 rounded-xl border border-green-100 bg-white p-4 sm:p-5">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <span className="text-sm font-extrabold uppercase tracking-widest text-green-700">
-              02 / Main Service
-            </span>
-
-            <h3 className="mt-2 text-2xl font-extrabold text-green-950 sm:text-3xl">
-              LANDSCAPE
-            </h3>
-
-            <p className="mt-3 max-w-2xl text-base leading-7 text-gray-600 sm:text-lg">
-              Layanan perencanaan dan desain landscape untuk
-              hunian, kawasan komersial, hospitality, wisata,
-              ruang publik, hingga pengembangan kawasan secara
-              menyeluruh.
-            </p>
-          </div>
-        </div>
-
-        <div className="flex shrink-0 items-center gap-3 self-end sm:self-center">
-          <span className="text-sm font-bold text-green-800">
-            {open ? "Tutup layanan" : "Lihat sub-layanan"}
-          </span>
-
-          <span
-            className={`flex h-11 w-11 items-center justify-center rounded-full bg-green-100 text-xl font-bold text-green-900 transition-transform ${
-              open ? "rotate-180" : ""
-            }`}
-          >
-            ↓
-          </span>
-        </div>
-      </button>
-
-      {/* SUB SERVICES */}
-      {open && (
-        <div className="border-t border-gray-200 bg-gray-50 p-5 sm:p-9">
-          <div className="mb-8">
-            <h4 className="text-xl font-extrabold text-green-950 sm:text-2xl">
-              Pilihan Sub-Layanan Landscape
+            <h4 className="text-base font-bold text-green-950">
+              Memiliki rencana pengembangan landscape?
             </h4>
 
-            <p className="mt-2 text-base leading-7 text-gray-600">
-              Temukan berbagai layanan desain landscape yang
-              dapat disesuaikan dengan karakter lahan dan
-              kebutuhan pengembangan ruang luar Anda.
+            <p className="mt-1 text-sm leading-6 text-gray-600">
+              Diskusikan kebutuhan desain ruang luar Anda bersama tim kami.
             </p>
           </div>
 
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {landscapeServices.map((service) => (
-              <SubServiceCard
-                key={service.id}
-                service={service}
-              />
-            ))}
-          </div>
+          <a
+            href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
+              "Halo, saya ingin berkonsultasi mengenai layanan Landscape."
+            )}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-10 shrink-0 items-center justify-center gap-2 rounded-lg bg-green-950 px-5 py-2.5 text-sm font-bold !text-white transition hover:bg-green-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-700 focus-visible:ring-offset-2"
+          >
+            Hubungi Kami
+            <span aria-hidden="true">→</span>
+          </a>
         </div>
-      )}
-    </div>
+      </div>
+    </section>
   );
 }
