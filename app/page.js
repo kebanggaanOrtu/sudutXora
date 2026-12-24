@@ -18,7 +18,7 @@ import {
   PiWrench,
 } from "react-icons/pi";
 import InteractiveMaps from "@/components/InteractiveMaps";
-import FAQ from "/src/components/Faq";
+import Faq from "@/components/Faq";
 // import heroSession from "@/home/heroSession";
 // import projectWorkflow from "@/home/projectWorkflow";
 
@@ -1118,7 +1118,7 @@ export default function HomePage() {
       </section>
 
       {/* FAQ */}
-      <FAQ />
+      <Faq/>
 
       <WhatsAppButton
         phoneNumber={siteConfig.whatsappNumber}

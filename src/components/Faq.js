@@ -3,7 +3,7 @@
 import { useState } from "react";
 import faqs from "@/data/faqs";
 
-export default function FAQ() {
+export default function Faq() {
   const [showAll, setShowAll] = useState(false);
 
   const visibleFaqs = showAll ? faqs : faqs.slice(0, 4);
