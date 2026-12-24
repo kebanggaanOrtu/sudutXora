@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { Suspense, useState, useEffect } from "react";
 import { useSearchParams } from "next/navigation";
 
 import WhatsAppButton from "@/components/WhatsAppButton";
@@ -13,7 +13,7 @@ import MaintenanceCard from "./MaintenanceCard";
 
 import { siteConfig } from "@/data/site";
 
-export default function ServicesPage() {
+function ServicesContent() {
   const searchParams = useSearchParams();
   const serviceParam = searchParams.get("service");
 
@@ -39,7 +39,6 @@ export default function ServicesPage() {
       current === service ? null : service
     );
   };
-
 
   return (
     <main id="konten-utama">
@@ -145,5 +144,13 @@ export default function ServicesPage() {
         message={siteConfig.whatsappMessage}
       />
     </main>
+  );
+}
+
+export default function ServicesPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-gray-50" />}>
+      <ServicesContent />
+    </Suspense>
   );
 }
