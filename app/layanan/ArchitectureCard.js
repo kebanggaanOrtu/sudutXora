@@ -1,6 +1,10 @@
 
 import { siteConfig } from "@/data/site";
 
+/* =========================
+   ARCHITECTURE SERVICES
+========================= */
+
 const architectureServices = [
   {
     id: "desain-arsitektur",
@@ -68,59 +72,93 @@ const architectureServices = [
   },
 ];
 
+/* =========================
+   SUB SERVICE CARD
+========================= */
+
 function SubServiceCard({ service }) {
   const whatsappMessage = encodeURIComponent(
     `Halo, saya tertarik dengan layanan ${service.title}. Saya ingin berkonsultasi lebih lanjut mengenai layanan tersebut.`
   );
 
-  return (
-    <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E9E3] bg-white transition duration-300 hover:-translate-y-1 hover:border-[#A9BDA7] hover:shadow-xl hover:shadow-green-950/[0.06]">
+  const whatsappUrl = `https://wa.me/${siteConfig.whatsappNumber}?text=${whatsappMessage}`;
 
-      {/* TOP ACCENT */}
-      <div className="h-1 w-full bg-[#DCE7D7] transition-colors duration-300 group-hover:bg-[#315D43]" />
+  return (
+    <article
+      className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#E5E9E3] bg-white transition duration-300 hover:-translate-y-1 hover:border-[#A9BDA7] hover:shadow-xl hover:shadow-green-950/[0.06]"
+    >
+
+      {/* =========================
+          TOP ACCENT
+      ========================= */}
+
+      <div className="h-1.5 w-full bg-[#DCE7D7] transition-colors duration-300 group-hover:bg-[#315D43]" />
+
 
       <div className="flex flex-1 flex-col p-5 sm:p-6 lg:p-7">
 
-        {/* NUMBER & CATEGORY */}
+        {/* =========================
+            NUMBER & CATEGORY
+        ========================= */}
+
         <div className="flex items-center justify-between gap-3">
 
-          <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#19392D] text-sm font-semibold text-[#C5D6A9]">
+          <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-[#19392D] text-base font-bold text-[#C5D6A9]">
             {service.number}
           </span>
 
-          <span className="rounded-full bg-[#F2F5F0] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-[#54705B] sm:text-xs">
+          <span className="rounded-full bg-[#EDF3E9] px-4 py-2 text-xs font-bold uppercase tracking-[0.1em] text-[#315D43] sm:text-sm">
             Architecture
           </span>
 
         </div>
 
-        {/* TITLE */}
-        <h3 className="mt-6 text-lg font-semibold leading-snug tracking-tight text-[#19392D] sm:text-xl">
+
+        {/* =========================
+            TITLE
+        ========================= */}
+
+        <h3 className="mt-6 text-xl font-bold leading-snug tracking-tight text-[#19392D] sm:text-[22px]">
           {service.title}
         </h3>
 
-        {/* DESCRIPTION */}
-        <p className="mt-3 text-sm leading-7 text-gray-600 sm:text-[15px]">
+
+        {/* =========================
+            DESCRIPTION
+        ========================= */}
+
+        <p className="mt-4 text-base leading-8 text-gray-700">
           {service.description}
         </p>
 
-        {/* DIVIDER */}
-        <div className="my-6 h-px bg-[#EAEDE8]" />
 
-        {/* SUITABLE FOR */}
+        {/* =========================
+            DIVIDER
+        ========================= */}
+
+        <div className="my-6 h-px bg-[#E5EAE2]" />
+
+
+        {/* =========================
+            SUITABLE FOR
+        ========================= */}
+
         <div className="flex-1">
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-3">
 
-            <span className="h-1.5 w-1.5 rounded-full bg-[#6D8A69]" />
+            <span className="h-2 w-2 shrink-0 rounded-full bg-[#668A63]" />
 
-            <h4 className="text-sm font-semibold text-[#19392D]">
+            <h4 className="text-base font-bold leading-7 text-[#19392D]">
               Layanan ini cocok untuk Anda yang:
             </h4>
 
           </div>
 
-          <ul className="mt-4 space-y-3">
+
+          {/* SUITABLE LIST */}
+
+          <ul className="mt-5 space-y-4">
 
             {service.suitableFor.map((item) => (
 
@@ -129,11 +167,11 @@ function SubServiceCard({ service }) {
                 className="flex items-start gap-3"
               >
 
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#EDF3E9] text-[11px] font-bold text-[#315D43]">
+                <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#EDF3E9] text-sm font-bold text-[#315D43]">
                   ✓
                 </span>
 
-                <span className="text-sm leading-6 text-gray-600">
+                <span className="text-base leading-7 text-gray-700">
                   {item}
                 </span>
 
@@ -145,21 +183,26 @@ function SubServiceCard({ service }) {
 
         </div>
 
-        {/* CTA */}
-        <div className="mt-7 border-t border-[#EAEDE8] pt-5">
+
+        {/* =========================
+            CTA WHATSAPP
+        ========================= */}
+
+        <div className="mt-8 border-t border-[#E5EAE2] pt-6">
 
           <a
-            href={`https://wa.me/${siteConfig.whatsappNumber}?text=${whatsappMessage}`}
+            href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Konsultasikan layanan ${service.title} melalui WhatsApp`}
-            className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl bg-[#19392D] px-4 py-3 text-sm font-semibold !text-white transition duration-300 hover:bg-[#315D43] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-700 focus-visible:ring-offset-2"
+            className="inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-[#19392D] px-5 py-4 text-center text-base font-bold !text-white transition duration-300 hover:bg-[#315D43] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-green-700/20 focus-visible:ring-offset-2"
           >
+
             Konsultasikan Layanan
 
             <span
-            aria-hidden="true"
-            className="inline-block text-lg text-white animate-[panah-kanan_1s_ease-in-out_infinite]"
+              aria-hidden="true"
+              className="inline-block text-xl text-white animate-[panah-kanan_1s_ease-in-out_infinite]"
             >
               →
             </span>
@@ -175,6 +218,10 @@ function SubServiceCard({ service }) {
 }
 
 
+/* =========================
+   ARCHITECTURE CARD
+========================= */
+
 export default function ArchitectureCard({ open }) {
   return (
     <section
@@ -183,22 +230,27 @@ export default function ArchitectureCard({ open }) {
       className="w-full"
     >
 
-      {/* SECTION INTRO */}
-      <div className="mb-6 rounded-2xl border border-[#E5E9E3] bg-white p-5 sm:p-6">
+      {/* =========================
+          SECTION INTRO
+      ========================= */}
 
-        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mb-7 rounded-2xl border border-[#E5E9E3] bg-white p-5 sm:p-7">
 
-          <div>
+        <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
 
-            <p className="text-xs font-semibold uppercase tracking-[0.15em] text-[#668064]">
+          {/* INTRO CONTENT */}
+
+          <div className="max-w-2xl">
+
+            <p className="text-sm font-bold uppercase tracking-[0.14em] text-[#54775A]">
               Architecture Services
             </p>
 
-            <h3 className="mt-2 text-xl font-semibold leading-snug text-[#19392D] sm:text-2xl">
+            <h3 className="mt-3 text-2xl font-bold leading-tight text-[#19392D] sm:text-3xl">
               Layanan Arsitektur
             </h3>
 
-            <p className="mt-2 max-w-2xl text-sm leading-7 text-gray-600">
+            <p className="mt-4 text-base leading-8 text-gray-700 sm:text-lg">
               Solusi desain dan perencanaan bangunan yang
               disesuaikan dengan kebutuhan, fungsi, serta
               karakter setiap proyek.
@@ -206,8 +258,17 @@ export default function ArchitectureCard({ open }) {
 
           </div>
 
-          <span className="w-fit shrink-0 rounded-full bg-[#EDF3E9] px-4 py-2 text-xs font-semibold text-[#315D43]">
-            05 Layanan
+
+          {/* SERVICE COUNT */}
+
+          <span className="flex w-fit shrink-0 items-center gap-2 rounded-xl bg-[#EDF3E9] px-5 py-3 text-base font-bold text-[#315D43]">
+
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white text-sm">
+              05
+            </span>
+
+            Jenis Layanan
+
           </span>
 
         </div>
@@ -215,8 +276,11 @@ export default function ArchitectureCard({ open }) {
       </div>
 
 
-      {/* SERVICE CARDS */}
-      <div className="grid grid-cols-1 items-stretch gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      {/* =========================
+          SERVICE CARDS
+      ========================= */}
+
+      <div className="grid grid-cols-1 items-stretch gap-5 sm:grid-cols-2 xl:grid-cols-3">
 
         {architectureServices.map((service) => (
 
@@ -230,22 +294,33 @@ export default function ArchitectureCard({ open }) {
       </div>
 
 
-      {/* BOTTOM CONSULTATION */}
-      <div className="mt-6 overflow-hidden rounded-2xl border border-[#DDE7D9] bg-[#F3F7F0] p-5 sm:p-6">
+      {/* =========================
+          BOTTOM CONSULTATION
+      ========================= */}
 
-        <div className="flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+      <div className="mt-7 overflow-hidden rounded-2xl border border-[#DCE7D7] bg-[#EDF3E9] p-5 sm:p-7">
+
+        <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+
+          {/* INFORMATION */}
 
           <div className="max-w-xl">
 
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#668064]">
-              Need Assistance?
-            </p>
+            <div className="flex items-center gap-2">
 
-            <h4 className="mt-2 text-lg font-semibold text-[#19392D] sm:text-xl">
+              <span className="h-2 w-2 rounded-full bg-[#668A63]" />
+
+              <p className="text-sm font-bold uppercase tracking-[0.13em] text-[#54775A]">
+                Need Assistance?
+              </p>
+
+            </div>
+
+            <h4 className="mt-3 text-xl font-bold leading-snug text-[#19392D] sm:text-2xl">
               Belum yakin layanan yang dibutuhkan?
             </h4>
 
-            <p className="mt-2 text-sm leading-7 text-gray-600">
+            <p className="mt-3 text-base leading-8 text-gray-700">
               Ceritakan rencana dan kebutuhan proyek Anda.
               Tim kami siap membantu memberikan informasi
               dan arahan yang sesuai.
@@ -253,16 +328,28 @@ export default function ArchitectureCard({ open }) {
 
           </div>
 
+
+          {/* WHATSAPP BUTTON */}
+
           <a
             href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(
               "Halo, saya ingin berkonsultasi mengenai layanan Architecture."
             )}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-3 rounded-xl bg-[#19392D] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#315D43] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-green-700 focus-visible:ring-offset-2 sm:w-auto"
+            aria-label="Hubungi tim kami melalui WhatsApp"
+            className="inline-flex min-h-14 w-full shrink-0 items-center justify-center gap-3 rounded-xl bg-[#19392D] px-7 py-4 text-base font-bold !text-white transition duration-300 hover:bg-[#315D43] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-green-700/20 focus-visible:ring-offset-2 sm:w-auto"
           >
+
             Hubungi Kami
-            <span aria-hidden="true">↗</span>
+
+            <span
+              aria-hidden="true"
+              className="text-xl animate-[panah-kanan_1s_ease-in-out_infinite]"
+            >
+              →
+            </span>
+
           </a>
 
         </div>
