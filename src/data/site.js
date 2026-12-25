@@ -9,7 +9,7 @@ export const siteConfig = {
   whatsappMessage:
     "Halo, saya ingin berkonsultasi mengenai jasa pembuatan dan perawatan taman.",
 
-  address: "Batam, Kepulauan Riau",
+  address: "Padang, Sumatera Barat, Indonesia",
 
   email: "sudutxora@gmail.com",
 
